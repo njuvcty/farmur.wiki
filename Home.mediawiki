@@ -1,0 +1,40 @@
+Welcome to the  wiki!   
+
+
+
+
+The MediaWiki software is used by tens of thousands of websites and thousands of companies and organizations. It powers Wikipedia and also this website. MediaWiki helps you collect and organize knowledge and make it available to people. It's powerful, multilingual, free and open, extensible, customizable, reliable, and free of charge. Find out more and if MediaWiki is right for you.
+
+OOjs UI icon advanced.svgSet up and run MediaWiki
+Download, install and configure MediaWiki
+Add functionality by installing extensions
+Problems? See Errors and symptoms and FAQ
+Don't own a server? See Hosting services
+Get professional development and consulting
+Join MediaWiki Stakeholders user group
+OOjs UI icon edit-ltr.svgEdit and use MediaWiki
+Learn how to navigate
+Learn how to edit a page
+Learn more about reading, editing, and personal customization
+OOjs UI icon chem.svgDevelop and extend code
+New to development?
+
+Start coding for a Wikimedia project
+How to make a MediaWiki skin
+How to work on MediaWiki or extensions' code
+Already a developer?
+
+Interact with content by using the Action API or Web API
+Read the developer docs or visit the developer hub
+OOjs UI icon ongoingConversation-rtl.svgGet help and contribute
+Cannot find the answer to a problem with MediaWiki? Ask the Support desk!
+Get involved as a translator, designer, documentation writer, tester, tech ambassador, …
+Report wrong software behavior or a feature proposal
+Echo (Notifications) megaphone.svgNews
+2022-03-31
+Security MediaWiki 1.35.6, 1.36.4 and 1.37.2 security releases are now available.
+2022-05-20 to 2022-05-22
+Maintenance update Wikimedia Hackathon 2022 (hybrid event)
+2022-04-06 to 2022-04-08
+Maintenance update EMWCon Spring 2022 (Houston, USA)
+More news F icon.svg Twitter logo blue.png
